@@ -1,3 +1,29 @@
 # Advent of Code 2026
 
 My solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Rust.
+
+## Project Structure
+
+```text
+├── inputs/          # Puzzle inputs (gitignored)
+│   ├── day01.txt
+│   └── day02.txt
+└── src/
+    └── bin/         # Puzzle solutions
+        ├── day01.rs
+        └── day02.rs
+```
+
+## Running Solutions
+
+Run a specific day using Cargo:
+
+```bash
+cargo run --release --bin day01
+```
+
+## Progress
+
+| Day | Part 1 | Part 2 | Solution |
+| :---: | :---: | :---: | :--- |
+| 01 | ⭐ | ⭐ | [day01.rs](src/bin/day01.rs) |
