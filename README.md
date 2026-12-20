@@ -27,3 +27,4 @@ cargo run --release --bin day01
 | Day | Part 1 | Part 2 | Solution |
 | :---: | :---: | :---: | :--- |
 | 01 | ⭐ | ⭐ | [day01.rs](src/bin/day01.rs) |
+| 02 | ⭐ | ⭐ | [day02.rs](src/bin/day02.rs) |
