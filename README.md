@@ -31,3 +31,4 @@ cargo run --release --bin day01
 | 03 | ⭐ | ⭐ | [day03.rs](src/bin/day03.rs) |
 | 04 | ⭐ | ⭐ | [day04.rs](src/bin/day04.rs) |
 | 05 | ⭐ | ⭐ | [day05.rs](src/bin/day05.rs) |
+| 06 | ⭐ | ⭐ | [day06.rs](src/bin/day06.rs) |
